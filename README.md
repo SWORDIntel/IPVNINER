@@ -2,7 +2,7 @@
 
 **Comprehensive Network Intelligence Platform for China's Decimal Network( Plan to polish this on the twenty seventh December)**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![SWORD original source: SRSL-1.2](https://img.shields.io/badge/SWORD%20original%20source-SRSL--1.2-blue.svg)](LICENSE)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 
 ---
@@ -416,7 +416,7 @@ Contributions are welcome! Please read our contributing guidelines and submit pu
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+SWORD-owned original source in this distribution is provided under the [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. Third-party components retain their respective licences.
 
 ---
 
